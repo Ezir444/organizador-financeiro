@@ -28,6 +28,7 @@ int main() {
             cin >> gasto;
             cout << "Informe o valor: ";
             cin >> valor;
+            cout << RegistrarOrcamento(gasto,valor);
             break;
     }
     return 0;
