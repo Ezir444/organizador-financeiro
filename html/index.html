@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <head>
+        
+        </head>
+    </header>
+    <main class="container">
+        <div class="formulario-container">
+            <form action="#">
+                <fieldset>
+                    <div class="registro-container">
+                        <label for="tipo-registro">Tipo de registro</label>
+                        <select name="tipo-registro" id="tipo-registro" required>
+                            <option value="Gastos">Gastos</option>
+                            <option value="Ganhos">Ganhos</option>
+                        </select>
+                    </div>
+            
+                    <div class="campo-container">
+                        <div class="lista-container">
+                            <label for="lista-ganho">Especifique o gasto</label>
+                            <input list="tipo-ganho" id="lista-ganho" name="lista-ganho">
+                        </div>
+
+                        <div class="tipo-container">
+                            <datalist id="tipo-ganho">
+                                <option value="Aluguel"></option>
+                                <option value="Trasporte"></option>
+                            </datalist>
+                            <label for="valor-gasto">Informe o valor gasto</label>
+                            <input type="number" name="campo-valor" id="campo-valor" required>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset class="button-container">
+                        <button type="submit">Corfirmar</button>
+                        <button type="reset">Apagar</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

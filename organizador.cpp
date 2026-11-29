@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <fstream>
+#include <ctime>
 
 using namespace std;
 
@@ -8,6 +9,7 @@ void Salvar(string resultado) {
     ofstream Myfile("registro.txt");
     Myfile << resultado;
 }
+
 string RegistrarOrcamento(string tipo,float valor) {
     return "Foi gasto um valor de " + tipo + " de " + to_string(valor);
 }

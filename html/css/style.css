@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background-color: #1E40AF;
+}
+
+  
+
+  
+.container {
+    display: flex;
+    background-color: #E2E8F0;
+    
+}
+
+.formulario-container {
+    display: flex;
+
+}
+
+.registro-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1%;
+}
+
+.campo-container {
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    gap: 3rem;
+    align-items: center;
+}
+
+.lista-container, .tipo-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}
