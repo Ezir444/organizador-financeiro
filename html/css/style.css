@@ -53,6 +53,13 @@ body {
     align-items: center;
 }
 
+#tipo-registro {
+    width: 50%;
+    text-align: center;
+    background-color: #c6be26;
+    color: black;
+    font-weight: 600;
+}
 .button-container {
     display: flex;
     justify-content: flex-end;

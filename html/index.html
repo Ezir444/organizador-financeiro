@@ -14,11 +14,11 @@
     </header>
     <main class="container">
         <div class="formulario-container">
-            <form action="#">
+            <form name="formulario" id="formulario">
                 <fieldset>
                     <div class="registro-container">
-                        <label for="tipo-registro">Tipo de registro</label>
-                        <select name="tipo-registro" id="tipo-registro" required>
+                        <label for="tipo-registro" id="label-registro">Tipo de registro</label>
+                        <select name="tipo-registro" id="tipo-registro" required onclick="mudarTexto()">
                             <option value="Gastos">Gastos</option>
                             <option value="Ganhos">Ganhos</option>
                         </select>
@@ -26,7 +26,7 @@
             
                     <div class="campo-container">
                         <div class="lista-container">
-                            <label for="lista-ganho">Especifique o gasto</label>
+                            <label for="lista-ganho" id="label-ganho">Tipo de gasto</label>
                             <input list="tipo-ganho" id="lista-ganho" name="lista-ganho">
                         </div>
 
@@ -35,17 +35,18 @@
                                 <option value="Aluguel"></option>
                                 <option value="Trasporte"></option>
                             </datalist>
-                            <label for="valor-gasto">Informe o valor gasto</label>
+                            <label for="valor-gasto">Valor</label>
                             <input type="number" name="campo-valor" id="campo-valor" required>
                         </div>
                     </div>
                 </fieldset>
                 <fieldset class="button-container">
-                        <button type="submit">Corfirmar</button>
+                        <button type="submit" id="btn-confirmar" onclick="armazenarRegistro">Confirmar</button>
                         <button type="reset">Apagar</button>
                 </fieldset>
             </form>
         </div>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
