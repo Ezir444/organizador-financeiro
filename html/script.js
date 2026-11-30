@@ -3,6 +3,7 @@ function mudarTexto() {
     console.log(valores)
     if (valores === "Ganhos") {
         document.querySelector("#label-ganho").innerHTML = "Gastos"
+    
     }
     else if (valores === "Gastos") {
         document.querySelector("#label-ganho").innerHTML = "Ganho" 
