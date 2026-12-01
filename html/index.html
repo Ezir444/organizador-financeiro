@@ -19,8 +19,8 @@
                     <div class="registro-container">
                         <label for="tipo-registro" id="label-registro">Tipo de registro</label>
                         <select name="tipo-registro" id="tipo-registro" required onclick="mudarTexto()">
-                            <option value="Gastos">Gastos</option>
-                            <option value="Ganhos">Ganhos</option>
+                            <option value="Gastos">Gasto</option>
+                            <option value="Ganhos">Ganho</option>
                         </select>
                     </div>
             
@@ -38,11 +38,15 @@
                             <label for="valor-gasto">Valor</label>
                             <input type="number" name="campo-valor" id="campo-valor" required>
                         </div>
+                        <div class="calendario-container">
+                            <label for="calendario">Data</label>
+                            <input type="date" name="calendario" name="calendario">
+                        </div>
                     </div>
                 </fieldset>
                 <fieldset class="button-container">
                         <button type="submit" id="btn-confirmar" onclick="armazenarRegistro">Confirmar</button>
-                        <button type="reset">Apagar</button>
+                        <button type="reset" id="btn-apagar">Apagar</button>
                 </fieldset>
             </form>
         </div>

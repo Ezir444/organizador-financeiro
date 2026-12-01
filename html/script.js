@@ -1,21 +1,16 @@
 function mudarTexto() {
-    let valores = document.forms["formulario"]["tipo-registro"].value;
+    const valores = document.forms["formulario"]["tipo-registro"].value;
     console.log(valores)
-    if (valores === "Ganhos") {
-        document.querySelector("#label-ganho").innerHTML = "Gastos"
+    if (valores === "Ganho") {
+        document.querySelector("#label-ganho").innerHTML = "Gasto"
     
     }
-    else if (valores === "Gastos") {
+    else if (valores === "Gasto") {
         document.querySelector("#label-ganho").innerHTML = "Ganho" 
     }
     
 
 } 
-function armazenarRegistro() {
-    valor = document.querySelector("#tipo-ganho")
-    console.log(typeof valor)
-}
 
-function mostrarLista() {
+const formulario = domument.querySelector("#formulario")
 
-}
