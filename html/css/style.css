@@ -22,9 +22,8 @@ body {
 .container {
     display: flex;
     background-color: #E2E8F0;
-    width: 100%;
-    padding-inline: 0.8rem;
     border: 1px solid black;
+    width: 100%;
     
 }
 
@@ -64,6 +63,12 @@ body {
     color: black;
     font-weight: 600;
 }
+
+.calendario-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 .button-container {
     display: flex;
     gap: 1rem;
@@ -74,3 +79,4 @@ body {
 #btn-confirmar, #btn-apagar {
     width: 40vw;
 }
+
