@@ -1,1 +1,1 @@
-Foi gasto um valor de aluguel de 650.000000
+tipo de gasto Gastos valor exemplo dia 2000-07-20
