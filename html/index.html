@@ -26,12 +26,12 @@
             
                     <div class="campo-container">
                         <div class="lista-container">
-                            <label for="lista-ganho" id="label-ganho">Tipo de gasto</label>
-                            <input list="tipo-ganho" id="lista-ganho" name="lista-ganho" placeholder="Selecioner ou digite opção">
+                            <label for="categoria" id="label-categoria">Tipo de gasto</label>
+                            <input list="tipo-categoria" id="categoria" name="categoria" placeholder="Selecioner ou digite opção">
                         </div>
 
                         <div class="tipo-container">
-                            <datalist id="tipo-ganho">
+                            <datalist id="tipo-categoria">
                                 <option value="Aluguel"></option>
                                 <option value="Trasporte"></option>
                             </datalist>
@@ -40,12 +40,12 @@
                         </div>
                         <div class="calendario-container">
                             <label for="calendario">Data</label>
-                            <input type="date" name="calendario" name="calendario">
+                            <input type="date" name="calendario" id="calendario">
                         </div>
                     </div>
                 </fieldset>
                 <fieldset class="button-container">
-                        <button type="submit" id="btn-confirmar" onclick="armazenarRegistro">Confirmar</button>
+                        <button type="submit" id="btn-confirmar" onclick="registro()">Confirmar</button>
                         <button type="reset" id="btn-apagar">Apagar</button>
                 </fieldset>
             </form>

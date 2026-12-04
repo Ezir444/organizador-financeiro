@@ -10,21 +10,18 @@ function mudarTexto() {
     }
 }
 
+function listarValores(id) {
+  const campo = document.querySelector(id)
+  return campo.value
+}
 
-document.getElementById("formulario").addEventListener("submit", function(evento) {
-      evento.preventDefault(); // Impede o navegador de recarregar ou abrir outra aba
+function registro() {
+  const tipoGasto = listarValores("#tipo-registro");
+  const categoria = listarValores("#categoria");
+  const campoValor = listarValores("#campo-valor");
+  const calendario = listarValores("#calendario");
 
-      // Pega os dados do formulário no formato padrão de POST
-      const dados = new URLSearchParams(new FormData(this));
+  console.log(tipoGasto,categoria,campoValor,calendario)
 
-      fetch("http://localhost:8080/enviar", {
-        method: "POST",
-        body: dados
-      })
-      .then(res => res.text())
-      .then(texto => {
-        document.getElementById("resposta").innerText = texto; // Mostra a resposta na mesma tela
-        this.reset(); // Limpa os campos do formulário
-      })
-      .catch(erro => console.error("Erro ao enviar:", erro));
-    });
+}
+
