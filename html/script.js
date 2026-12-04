@@ -21,7 +21,13 @@ function registro() {
   const campoValor = listarValores("#campo-valor");
   const calendario = listarValores("#calendario");
 
-  console.log(tipoGasto,categoria,campoValor,calendario)
+ const objeto = {
+   tipo : tipoGasto,
+   categoria : categoria,
+   valor : campoValor,
+   calendario : calendario
+ }
+  console.log(objeto)
 
 }
 
