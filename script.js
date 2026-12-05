@@ -1,3 +1,4 @@
+
 function mudarTexto() {
     const valores = document.forms["formulario"]["tipo-registro"].value;
     console.log(valores)
@@ -26,8 +27,16 @@ function registro() {
    categoria : categoria,
    valor : campoValor,
    calendario : calendario
- }
-  console.log(objeto)
+ };
+  salvarJson(objeto);
 
 }
+
+function salvarJson(registros) {
+  let json = JSON.stringify(registros);
+  localStorage.setItem("registros",json);
+  const formulario = document.querySelector("form");
+  formulario.reset()
+  window.alert(json)
+};
 
