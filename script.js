@@ -1,7 +1,12 @@
 const selecoesTipoRegistro = document.querySelector("#registros");
+const formulario = document.querySelector('#formulario');
 
 alterarTextoHtml = function(tag,valor) {
   document.querySelector(tag).textContent = valor;
+}
+
+pegarValoresHtml = function(tag) {
+  return document.querySelector(tag).value;
 }
 
 selecoesTipoRegistro.addEventListener('click',(event) => {
@@ -19,33 +24,10 @@ selecoesTipoRegistro.addEventListener('click',(event) => {
   };
 });
 
+//Em teste, desejo fazer um formulario que pegue os valores dos inputs, desejo fazer salvamento depois com localStorage
+formulario.addEventListener('submit',function(event) {
+  event.defaultPrevent();
+  window.alert("oi")
+});
 
-function listarValores(id) {
-  const campo = document.querySelector(id)
-  return campo.value
-}
-
-function registro() {
-  const tipoGasto = listarValores("#tipo-registro");
-  const categoria = listarValores("#categoria");
-  const campoValor = listarValores("#campo-valor");
-  const calendario = listarValores("#calendario");
-
- const objeto = {
-   tipo : tipoGasto,
-   categoria : categoria,
-   valor : campoValor,
-   calendario : calendario
- };
-  salvarJson(objeto);
-
-}
-
-function salvarJson(registros) {
-  let json = JSON.stringify(registros);
-  localStorage.setItem("registros",json);
-  const formulario = document.querySelector("form");
-  formulario.reset()
-  window.alert(json)
-};
 
