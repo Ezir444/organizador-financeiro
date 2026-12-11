@@ -1,15 +1,24 @@
+const selecoesTipoRegistro = document.querySelector("#registros");
 
-function mudarTexto() {
-    const valores = document.forms["formulario"]["tipo-registro"].value;
-    console.log(valores)
-    if (valores === "Ganho") {
-        document.querySelector("#label-ganho").textContent = "Gasto";
-    
-    }
-    else if (valores === "Gasto") {
-        document.querySelector("#label-ganho").textContent = "Ganho";
-    }
+alterarTextoHtml = function(tag,valor) {
+  document.querySelector(tag).textContent = valor;
 }
+
+selecoesTipoRegistro.addEventListener('click',(event) => {
+  const selecionado = event.target.value;
+
+  switch(selecionado) {
+    case ("Ganho"):
+      alterarTextoHtml("#label-registros","Tipo de Ganho");
+      alterarTextoHtml("#label-categoria","Gasto");
+      break
+    case ("Gasto"): 
+      alterarTextoHtml("#label-registros","Tipo de Gasto");
+      alterarTextoHtml("#label-categoria","Ganho");
+      break 
+  };
+});
+
 
 function listarValores(id) {
   const campo = document.querySelector(id)
