@@ -8,75 +8,7 @@ html,body {
     height: 100%;
 }
 
-body {
+.nav-container {
     display: flex;
-    height: 100%;
-    justify-content: center;
-    align-items: center;
-    background-color: #1E40AF;
+    justify-content: space-between;
 }
-
-  
-
-  
-.container {
-    display: flex;
-    background-color: #E2E8F0;
-    border: 1px solid black;
-    width: 100%;
-    
-}
-
-.formulario-container {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-
-}
-
-.registro-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
-}
-
-.campo-container {
-    display: flex;
-    flex-direction: column;
-    padding: 2rem;
-    gap: 3rem;
-    align-items: center;
-}
-
-.lista-container, .tipo-container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-#registros {
-    width: 50%;
-    text-align: center;
-    background-color: #c6be26;
-    color: black;
-    font-weight: 600;
-}
-
-.calendario-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.button-container {
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    align-items: center;
-}
-
-#btn-confirmar, #btn-apagar {
-    width: 40vw;
-}
-
