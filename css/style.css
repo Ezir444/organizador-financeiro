@@ -10,5 +10,37 @@ html,body {
 
 .nav-container {
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40%;
+    background-color: #362772;
+    color: white;
+}
+
+.logo-container {
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+}
+
+.links {
+    text-decoration: none;
+    color: white;
+}
+
+.titulo-container {
+    text-align: center;
+    background-color: #583EC1;
+}
+
+.widgets-container {
+    border: 1px solid black;
+}
+
+.selecao-div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: #583EC1;
 }

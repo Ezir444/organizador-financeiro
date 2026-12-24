@@ -7,22 +7,44 @@
         <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
-        <header>
+        <header class="header-container">
             <nav class="nav-container">
                 <div class="logo-container">
-                    <img src="" class="logo" alt="logo imagem">
-                    <span>Inicio</span>
+                    <a href="index.html" class="links">Home</a>
                 </div>
-                <div>
-                    <a href="registros.html">Registros</a>
+
+                <div class="paginas-container">
+                    <a href="registros.html" class="links">Registros</a>
                 </div>
+
             </nav>
         </header>
-        <main>
-            <form class="formulario-container">
 
-            </form>
-        </main>
+            <main>
+                <section class="titulo-container">
+                    <h1>Organizador financeiro</h1>
+                    <p>Esse organizador busca ser uma forma simples de registrar gastos e ganhos do úsuario, com ele você seleciona uma categoria e registra quanto ganhou ou gasto no mês.</p>
+                </section>
+
+                <section class="widgets-container">
+
+                    <div class="selecao-div">
+
+                        <span>Especifique categoria: </span>
+                        <select name="caixa-selecao" id="caixa-selecao">
+                            <option value="Registrar-gasto">Registrar gastos</option>
+                            <option value="Registrar-ganho">Registrar ganhos</option>
+                        </select>
+
+                    </div>
+                    
+                    <div>
+                        <label for="categorias">Categoria</label>
+                        
+                    </div>
+                </section>
+            </main>
+
         <footer>
 
         </footer>
