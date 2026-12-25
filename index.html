@@ -21,32 +21,36 @@
         </header>
 
             <main>
-                <section class="titulo-container">
-                    <h1>Organizador financeiro</h1>
-                    <p>Esse organizador busca ser uma forma simples de registrar gastos e ganhos do úsuario, com ele você seleciona uma categoria e registra quanto ganhou ou gasto no mês.</p>
-                </section>
 
-                <section class="widgets-container">
-
-                    <div class="selecao-div">
-
-                        <span>Especifique categoria: </span>
-                        <select name="caixa-selecao" id="caixa-selecao">
-                            <option value="Registrar-gasto">Registrar gastos</option>
-                            <option value="Registrar-ganho">Registrar ganhos</option>
-                        </select>
-
+                <section class="container-central">
+                    <div class="titulo-container">
+                        <h1>Organizador financeiro</h1>
+                        <p>Esse organizador busca ser uma forma simples de registrar gastos e ganhos do úsuario, com ele você seleciona uma categoria e registra quanto ganhou ou gasto no mês.</p>
                     </div>
-                    
-                    <div>
-                        <label for="categorias">Categoria</label>
+
+                    <form action="#" class="formulario-ganho">
+                        <div class="selecao-div">
+                            <h2>Registrar gasto</h2>
+                        </div>
                         
-                    </div>
+                        <div class="categoria-div">
+                            <label for="tipo-categoria" id="label-registro">Adicionar novo registro</label>
+                            <input list="tipo-categoria" name="categorias" id="categoria" placeholder="especifique categoria" required>
+                            <datalist id="tipo-categoria">
+                                <option value="aluguel">Aluguel</option>
+                                <option value="transporte">Transporte</option>
+                            </datalist>
+                            <input name="input-valor" id="input-valor" placeholder="informe o valor" required>
+                            <input type="date">
+                        </div>
+                    </form>
+                
                 </section>
+
             </main>
 
         <footer>
-
+            <p>Criado por David Reis @2026</p>
         </footer>
     </body>
 </html>
