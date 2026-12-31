@@ -5,6 +5,7 @@
         <title>Organizador Financeiro</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="css/style.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <header class="header-container">
@@ -28,7 +29,7 @@
                         <p>Esse organizador busca ser uma forma simples de registrar gastos e ganhos do úsuario, com ele você seleciona uma categoria e registra quanto ganhou ou gasto no mês.</p>
                     </div>
 
-                    <form action="#" class="formulario-ganho">
+                    <form class="formulario">
                         <div class="selecao-div">
                             <h2>Registrar gasto</h2>
                         </div>
@@ -41,10 +42,15 @@
                                 <option value="transporte">Transporte</option>
                             </datalist>
                             <input name="input-valor" id="input-valor" placeholder="informe o valor" required>
-                            <input type="date">
+                            <input type="date" id="calendario">
+                        </div>
+                        <div class="botoes-div">
+                            <button type="submit" id="botao-submit">Enviar</button>
+                            <button type="reset" id="botao-reset">Apagar</button>
                         </div>
                     </form>
-                
+                    
+                    <div class="avisos"> <p class="mensagem-alerta"></p></div>
                 </section>
 
             </main>

@@ -57,7 +57,7 @@ html,body {
     background-color: #583EC1;
 }
 
-.formulario-ganho {
+.formulario {
     display: flex;
     flex-direction: column;
     margin: 2rem;
@@ -74,6 +74,14 @@ html,body {
     margin: 1rem;
     
 }
+
+.botoes-div {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: end;
+}
+
 footer {
     text-align: center;
     background-color: #362772;

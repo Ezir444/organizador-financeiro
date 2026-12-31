@@ -1,49 +1,26 @@
-const selecoesTipoRegistro = document.querySelector("#registros");
-const formulario = document.querySelector('#formulario');
+const formulario = document.querySelector('.formulario');
+const mensagem = document.querySelector('.mensagem-alerta');
 
-validarFormulario = function(categoria,valor) {
-  if (categoria.lenght === 0) {
-    return false, "Categoria não pode estar vazia"
-  }
-  else if (valor < 0 || valor === 0) {
-    return false, "Valor inválido, digite novamente"
-  }
-  
-}
 
-alterarTextoHtml = function(tag,valor) {
-  document.querySelector(tag).textContent = valor;
-}
-
-pegarValoresHtml = function(tag) {
-  return document.querySelector(tag).value;
-}
-
-selecoesTipoRegistro.addEventListener('click',(event) => {
-  const selecionado = event.target.value;
-
-  switch(selecionado) {
-    case ("Ganho"):
-      alterarTextoHtml("#label-registros","Tipo de Ganho");
-      alterarTextoHtml("#label-categoria","Gasto");
-      break
-    case ("Gasto"): 
-      alterarTextoHtml("#label-registros","Tipo de Gasto");
-      alterarTextoHtml("#label-categoria","Ganho");
-      break 
-  };
-});
-
-console.log(formulario)
-//Em teste, desejo fazer um formulario que pegue os valores dos inputs, desejo fazer salvamento depois com localStorage
 formulario.addEventListener('submit',(event) => {
   event.preventDefault();
-  const registros = {
-    tipo : pegarValoresHtml("#registros"),
-    categoria : pegarValoresHtml("#categoria"),
-    valor : pegarValoresHtml("#campo-valor"),
-    calendario : pegarValoresHtml("#calendario")
-  }
-});
+  const categoria = document.querySelector('#categoria');
+  const valor = document.querySelector('#input-valor');
+  const calendario = document.querySelector('#calendario');
+
+  const tipoCategoria = categoria.value.trim();
+  const valorGasto = valor.value;
+  const diaRegistrado = calendario.value;
+
+  const registros = {[tipoCategoria] : {"dinheiro" : valorGasto, "dia" : diaRegistrado}}
+
+  const registroEmString = JSON.stringify(registros)
+
+
+
+  
+  localStorage.setItem('registros',registroEmString)
+  mensagem.textContent = `Categoria: ${categoria.value.trim()}, Valor: ${valor.value}, Dia: ${calendario.value}`;
+})
 
 
