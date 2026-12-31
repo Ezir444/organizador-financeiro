@@ -31,7 +31,7 @@
 
                     <form class="formulario">
                         <div class="selecao-div">
-                            <h2>Registrar gasto</h2>
+                            <h2>Novo Registro</h2>
                         </div>
                         
                         <div class="categoria-div">
@@ -43,6 +43,16 @@
                             </datalist>
                             <input name="input-valor" id="input-valor" placeholder="informe o valor" required>
                             <input type="date" id="calendario">
+                            <input type="text" placeholder="Descrição" id="campo-descricao">
+                            
+                            <fieldset class="checkbox-div">
+                                <legend>Selecione categoria</legend>
+                                    <label for="gasto"><input type="radio" id="gasto" name="registro-categoria" value="gasto" checked>Gasto</label>
+                                    <label for="ganho"><input type="radio" id="ganho" name="registro-categoria" value="ganho">Ganho</label>
+                                    <label for="receber"><input type="radio" id="receber" name="registro-categoria" value="receber">A receber</label>
+
+                            </fieldset>
+                            
                         </div>
                         <div class="botoes-div">
                             <button type="submit" id="botao-submit">Enviar</button>

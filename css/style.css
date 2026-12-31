@@ -75,6 +75,18 @@ html,body {
     
 }
 
+#campo-descricao {
+    height: 5rem;
+    width: 100%;
+    
+}
+
+.checkbox-div {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(122, 215, 139);
+    padding: 0.5rem;
+}
 .botoes-div {
     display: flex;
     flex-direction: row;
